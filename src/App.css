@@ -1,38 +1,52 @@
 .App {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  min-height: 100vh;
+  padding: 50px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.dashboard {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  gap: 40px;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  flex-wrap: wrap;
 }
 
-.App-link {
-  color: #61dafb;
+.buttons {
+padding: 100px;
+border: 3px solid #0048ff;  
+grid-template-columns: repeat(4, 1fr);
+display: flex;
+flex-wrap: wrap;       
+gap: 10px;
+width: 250px;    
+border-radius: 10px;    
+background-color: #f8f8f8; 
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.calculator button {
+  margin: 5px;
+  padding: 15px 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: #ddd;
+  cursor: pointer;
 }
+
+.ToDoList {
+padding: 100px;
+border: 3px solid #0048ff;  
+grid-template-columns: repeat(4, 1fr);
+display: flex;
+flex-wrap: wrap;       
+gap: 10px;
+width: 250px;    
+border-radius: 10px;    
+background-color: #f8f8f8; 
+
+}
+
+
+
