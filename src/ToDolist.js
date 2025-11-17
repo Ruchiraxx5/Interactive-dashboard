@@ -6,7 +6,7 @@ const ToDoList = () => {
   const [input, setInput] = useState("");
   const [fontSize, setFontSize] = useState(16);
 
-  // NEW: background colour of the whole box
+  
   const [bgColor, setBgColor] = useState("#ffffff");
 
   const addTask = () => {
@@ -29,8 +29,7 @@ const ToDoList = () => {
     setTasks(newTasks);
   };
 
-  // NEW: change highlight colour
-  const changeHighlight = (index, color) => {
+  /  const changeHighlight = (index, color) => {
     const newTasks = [...tasks];
     newTasks[index].highlightColor = color;
     setTasks(newTasks);
@@ -59,7 +58,7 @@ const ToDoList = () => {
     >
       <h2>To-Do List</h2>
 
-      {/* Background Colour Picker */}
+
       <label>Background Colour: </label>
       <input
         type="color"
@@ -115,7 +114,7 @@ const ToDoList = () => {
               onChange={(e) => updateTask(index, e.target.value)}
             />
 
-            {/* Colour Picker For Highlighting */}
+           
             <input
               type="color"
               value={task.highlightColor || "#ffffff"}
